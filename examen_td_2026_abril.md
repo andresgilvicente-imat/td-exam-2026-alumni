@@ -12,7 +12,7 @@
 - C) Ejecuta contenedores directamente
 - D) Puede usar afinidad/anti-afinidad
 
-**Solución:** A, B, D
+**Solución:** 
 
 ## **2. Sobre el API Server, elige las respuestas correctas:**
 
@@ -21,7 +21,7 @@
 - C) Almacena estado directamente en etcd
 - D) Ejecuta Pods
 
-**Solución:** A, B, C
+**Solución:**
 
 
 ## **3. Elige la respuesta correcta sobre Terraform**
